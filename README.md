@@ -123,7 +123,7 @@ For detailed data contracts, extension ports (`Memory`, `Tool`, `Output Parser`)
 ## Key Features & Implementation
 
 - **Automated Email Retrieval**: Periodically fetches unread Gmail messages and extracts sender details, subject lines, and full body content.
-- **AI-Powered Email Analysis**: Connects the n8n AI Agent node to Google Gemini to interpret context, recognize sender intent, and draft personalized, professional replies via custom system prompts.
+- **AI-Powered Email Analysis**: Connects the n8n AI Agent node to Google Gemini using an **XML-structured few-shot system prompt** (`<Role>`, `<Goal>`, `<Instructions>`, `<UserInfo>`, `<Examples>`) to interpret context, recognize sender intent, and draft human-like professional replies.
 - **End-to-End Workflow Automation**: Processes batches of incoming emails sequentially/iteratively inside n8n with clean visibility into item counts at every stage.
 - **Structured Data Management**: Logs sender info, original email content, and generated replies in Airtable for centralized tracking and human review.
 - **Automated Inbox Management**: Marks handled messages as read automatically to prevent duplicate processing.
@@ -158,7 +158,7 @@ gmail-ai-agent/
 ├── docs/
 │   ├── architecture.md              # Deep-dive system architecture, sequence flow, and safeguards
 │   ├── setup-guide.md               # Step-by-step setup for Gmail OAuth2, Gemini, Airtable, and n8n
-│   ├── prompts.md                   # System & user prompt templates for the AI Agent node
+│   ├── prompts.md                   # XML few-shot system prompt & user prompt templates for the AI Agent
 │   └── airtable-schema.md           # Recommended Airtable table fields and types
 └── workflows/
     └── README.md                    # Instructions for exporting/importing the sanitized n8n workflow JSON
@@ -187,7 +187,7 @@ gmail-ai-agent/
 Key software engineering and AI engineering competencies demonstrated in this project:
 
 - **AI Agent Development**: Designing an autonomous agent pipeline with clear separation between ingestion, reasoning, persistence, and side effects.
-- **Prompt Engineering**: Crafting structured system instructions for tone consistency, intent detection, and context-grounded reply generation.
+- **Prompt Engineering**: Crafting structured XML system instructions (`<Role>`, `<Goal>`, `<UserInfo>`, and 3-shot `<Examples>`) for tone consistency, intent detection, and context-grounded reply generation.
 - **LLM Integration (Google Gemini)**: Connecting Gemini as the reasoning model inside an agentic workflow.
 - **Workflow Automation (n8n)**: Building multi-step, scheduled, batch-capable automation with Gmail and Airtable nodes.
 - **Gmail API Integration**: Handling message querying (`getAll`), full payload hydration (`get`), and state mutation (`markAsRead`).
