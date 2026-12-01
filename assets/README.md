@@ -23,10 +23,10 @@ If you later want to replace or mirror the external links with an embedded GitHu
 4. GitHub automatically uploads the video to `github.com/user-attachments/assets/...` and embeds an interactive player without bloating your Git history.
 
 ### Option 2: External Hosting (YouTube / Loom / Google Drive)
-Upload your walkthrough video externally and update the **Demo Video** section in `README.md` with a clickable preview badge or link:
+Currently configured using Google Drive preview links in `README.md`:
 
 ```markdown
-[![Watch Demo Video](assets/workflow-architecture.png)](https://your-video-url)
+[![Watch Demo Video](assets/workflow-architecture.png)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
 ```
 
 ### Option 3: Commit Directly to `assets/`

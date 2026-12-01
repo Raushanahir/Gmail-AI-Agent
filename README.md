@@ -42,10 +42,10 @@ Watch both walkthrough videos covering the live n8n workflow execution and the s
 
 | Video | Description | Watch |
 | :--- | :--- | :--- |
-| **1. Workflow Demo** | Live n8n workflow execution showing unread email retrieval, Gemini reply generation, Airtable logging, and marking as read | [![Watch Workflow Demo](https://img.shields.io/badge/Watch-Workflow%20Demo-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing) |
-| **2. How It Works (Explanation)** | Detailed explanation of how the Gmail AI Agent architecture and workflow operate end-to-end | [![Watch Explanation Video](https://img.shields.io/badge/Watch-How%20It%20Works-34A853?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing) |
+| **1. Workflow Demo** | Live n8n workflow execution showing unread email retrieval, Gemini reply generation, Airtable logging, and marking as read | [![Watch Demo Video](https://img.shields.io/badge/Watch%20Demo%20Video-Google%20Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing) |
+| **2. How It Works (Explanation)** | Detailed explanation of how the Gmail AI Agent architecture and workflow operate end-to-end | [![Watch Explanation Video](https://img.shields.io/badge/Watch%20How%20It%20Works-Google%20Drive-34A853?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing) |
 
-- **Direct Links:** [Workflow Demo Video](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing) | [How It Works Explanation Video](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing)
+- **Direct Links:** [Watch Demo Video — Workflow Walkthrough (Google Drive)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing) | [Watch How It Works — Explanation Video (Google Drive)](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing)
 
 ---
 
