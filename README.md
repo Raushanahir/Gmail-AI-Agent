@@ -13,7 +13,7 @@ An AI-powered Gmail automation agent built with **n8n**, **Google Gemini**, the 
 ## Table of Contents
 
 - [Overview](#overview)
-- [Demo Video](#demo-video)
+- [Demo Videos](#demo-videos)
 - [Motivation & Objective](#motivation--objective)
 - [Architecture & Workflow](#architecture--workflow)
 - [Key Features & Implementation](#key-features--implementation)
@@ -36,15 +36,16 @@ Managing high-volume inboxes manually leads to repetitive drafting and inconsist
 
 ---
 
-## Demo Video
+## Demo Videos
 
-Watch the live end-to-end **n8n Gmail AI Agent** workflow walkthrough:
+Watch both walkthrough videos covering the live n8n workflow execution and the step-by-step system explanation:
 
-[![Watch Workflow Demo on Google Drive](https://img.shields.io/badge/Watch%20Workflow%20Demo-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
+| Video | Description | Watch |
+| :--- | :--- | :--- |
+| **1. Workflow Demo** | Live n8n workflow execution showing unread email retrieval, Gemini reply generation, Airtable logging, and marking as read | [![Watch Workflow Demo](https://img.shields.io/badge/Watch-Workflow%20Demo-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing) |
+| **2. How It Works (Explanation)** | Detailed explanation of how the Gmail AI Agent architecture and workflow operate end-to-end | [![Watch Explanation Video](https://img.shields.io/badge/Watch-How%20It%20Works-34A853?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing) |
 
-[![Watch the Gmail AI Agent Workflow Demo](assets/workflow-architecture.png)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
-
-> **Direct Video Link:** [Gmail AI Agent — Full Workflow Walkthrough (Google Drive)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
+- **Direct Links:** [Workflow Demo Video](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing) | [How It Works Explanation Video](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing)
 
 ---
 
@@ -66,11 +67,15 @@ Minimize repetitive email management tasks, improve response efficiency, and mai
 
 ### How It Works
 
-![How the project actually works](assets/how-it-works.png)
+[![How the project actually works](assets/how-it-works.png)](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing)
+
+_[Watch the "How It Works" explanation video (Google Drive)](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing)_
 
 ### n8n Workflow Canvas
 
-![n8n Gmail AI Agent Workflow](assets/workflow-architecture.png)
+[![n8n Gmail AI Agent Workflow](assets/workflow-architecture.png)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
+
+_[Watch the live workflow demo video (Google Drive)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)_
 
 ### Execution Flow
 

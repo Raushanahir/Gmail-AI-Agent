@@ -7,13 +7,14 @@ This folder stores visual architecture assets and optional demo recordings for t
 - `how-it-works.png` — High-level 5-step workflow architecture diagram (`Schedule Trigger` -> `Gmail – Fetch Emails` -> `AI Agent + Google Gemini` -> `Airtable` -> `Mark as Read`, plus `Optional: Send Email`).
 - `workflow-architecture.png` — Screenshot of the live n8n workflow canvas showing the trigger, Gmail nodes, AI Agent + Google Gemini Chat Model, Airtable record creation, and mark-as-read step.
 
-## Demo Video
+## Demo Videos
 
-The workflow walkthrough is hosted on Google Drive and linked from `README.md`:
+The project walkthrough videos are hosted on Google Drive and linked from `README.md`:
 
-- [Watch Workflow Walkthrough (Google Drive)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
+- [Workflow Demo Video (Google Drive)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing) — Live n8n workflow execution.
+- [How It Works Explanation Video (Google Drive)](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing) — Step-by-step explanation of how the project works.
 
-If you later want to replace or mirror the external link with an embedded GitHub video or local file, use one of the options below:
+If you later want to replace or mirror the external links with an embedded GitHub video or local file, use one of the options below:
 
 ### Option 1: GitHub Native Video Embed (Recommended)
 1. Push this repository to GitHub.

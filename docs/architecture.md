@@ -2,11 +2,15 @@
 
 ## High-Level Flow
 
-![How the project actually works](../assets/how-it-works.png)
+[![How the project actually works](../assets/how-it-works.png)](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing)
+
+_[Watch the "How It Works" explanation video](https://drive.google.com/file/d/1U461Bzvy1IkthJQsZb6RQHmETBIEI6Nd/view?usp=sharing)_
 
 ## n8n Workflow Canvas
 
-![n8n Gmail AI Agent Workflow](../assets/workflow-architecture.png)
+[![n8n Gmail AI Agent Workflow](../assets/workflow-architecture.png)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
+
+_[Watch the live workflow demo video](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)_
 
 ## Architectural Overview
 
