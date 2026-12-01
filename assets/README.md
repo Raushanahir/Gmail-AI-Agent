@@ -4,6 +4,7 @@ This folder stores visual architecture assets and optional demo recordings for t
 
 ## Included Files
 
+- `how-it-works.png` — High-level 5-step workflow architecture diagram (`Schedule Trigger` -> `Gmail – Fetch Emails` -> `AI Agent + Google Gemini` -> `Airtable` -> `Mark as Read`, plus `Optional: Send Email`).
 - `workflow-architecture.png` — Screenshot of the live n8n workflow canvas showing the trigger, Gmail nodes, AI Agent + Google Gemini Chat Model, Airtable record creation, and mark-as-read step.
 
 ## Adding Your Demo Video

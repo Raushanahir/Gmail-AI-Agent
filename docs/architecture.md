@@ -1,5 +1,11 @@
 # System Architecture — Gmail AI Agent
 
+## High-Level Flow
+
+![How the project actually works](../assets/how-it-works.png)
+
+## n8n Workflow Canvas
+
 ![n8n Gmail AI Agent Workflow](../assets/workflow-architecture.png)
 
 ## Architectural Overview

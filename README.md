@@ -66,6 +66,12 @@ Minimize repetitive email management tasks, improve response efficiency, and mai
 
 ## Architecture & Workflow
 
+### How It Works
+
+![How the project actually works](assets/how-it-works.png)
+
+### n8n Workflow Canvas
+
 ![n8n Gmail AI Agent Workflow](assets/workflow-architecture.png)
 
 ### Execution Flow
@@ -128,6 +134,7 @@ gmail-ai-agent/
 ├── .gitignore                       # Ignores credentials, local env files, and n8n state
 ├── .env.example                     # Reference configuration variables & credential checklist
 ├── assets/
+│   ├── how-it-works.png             # High-level 5-step workflow architecture diagram
 │   ├── workflow-architecture.png    # n8n canvas screenshot of the live workflow
 │   └── README.md                    # Guide for adding/embedding demo videos and visual assets
 ├── docs/
