@@ -54,7 +54,7 @@ Configure each node in n8n in the following order:
 5. **Create a record** (`Airtable` node)
    - **Resource**: `Record`
    - **Operation**: `Create` (`create: record`)
-   - Select your **Base** and **Table**, then map sender name/email, subject, original body, and `{{ $json.output }}` (the AI-generated reply) to your columns.
+   - Select your **Base** (`Gmail AI Agent`) and **Table** (`Table 1`), then map `Sender Name`, `From Email`, `Email Body`, `Body Draft Reply` (`{{ $json.output }}`), and `Thread ID` (`{{ $('Get All Details').item.json.threadId }}`). See [`airtable-schema.md`](airtable-schema.md) for full field mappings.
 6. **Mark a message as read** (`Gmail` node)
    - **Resource**: `Message`
    - **Operation**: `Mark as Read` (`markAsRead: message`)

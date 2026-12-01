@@ -60,8 +60,10 @@ sequenceDiagram
 
 ### 3. Persistence & Inbox State (`Create a record` -> `Mark a message as read`)
 - **Order of Operations (Reliability by Design)**:
-  1. **Persist First (`Create a record`)**: Saves the sender details, original email, and AI-generated reply to Airtable before mutating Gmail state.
+  1. **Persist First (`Create a record`)**: Saves `Sender Name`, `From Email`, `Email Body`, `Body Draft Reply`, and `Thread ID` to Airtable (`Gmail AI Agent` -> `Table 1`) before mutating Gmail state.
   2. **Mutate State Second (`Mark a message as read`)**: Only marks the email as read after Airtable confirms record creation. If a transient error occurs before or during Airtable persistence, the message stays unread and can be retried cleanly on the next scheduled poll.
+
+![Airtable Data Storage — Gmail AI Agent](../assets/airtable-storage.jpg)
 
 ### 4. Optional Auto-Send vs. Human-in-the-Loop
 - **Default Safe Mode (Human-in-the-Loop)**: Drafts are stored in Airtable for manual review and approval before sending.
@@ -72,6 +74,6 @@ sequenceDiagram
 ## Operational Safeguards & Recommendations
 
 - **Loop Prevention**: Filter out `noreply@`, automated mailer-daemons, newsletters, and emails sent by your own address to prevent auto-reply loops.
-- **Idempotency**: Store the Gmail `Message ID` in Airtable so duplicate processing can be detected if a run is interrupted between Airtable creation and `markAsRead`.
+- **Idempotency**: Store the Gmail `Thread ID` (and optionally `Message ID`) in Airtable so duplicate processing can be detected if a run is interrupted between Airtable creation and `markAsRead`.
 - **Rate Limits & Quotas**: Cap `Get All Mails` batch size (e.g., 5–10 emails per interval) to stay comfortably within Gmail API, Gemini API, and Airtable API rate limits.
 - **PII & Secret Hygiene**: Store OAuth2 tokens and API keys strictly inside n8n's encrypted Credentials Manager rather than hardcoding them in node fields or committing exported credentials.

@@ -98,11 +98,25 @@ flowchart LR
 | **2** | **Get All Mails** | Gmail (`getAll: message`) | Queries Gmail for unread messages matching filter criteria. |
 | **3** | **Get All Details** | Gmail (`get: message`) | Retrieves complete email payload (sender, subject, body, thread/message IDs). |
 | **4** | **AI Agent** | n8n AI Agent + **Google Gemini Chat Model** | Analyzes email context and intent using a custom system prompt to draft a professional reply. |
-| **5** | **Create a record** | Airtable (`create: record`) | Stores sender details, subject, original message body, and the AI-generated reply. |
+| **5** | **Create a record** | Airtable (`create: record`) | Stores `Sender Name`, `From Email`, `Email Body`, `Body Draft Reply`, and `Thread ID`. |
 | **6** | **Mark a message as read** | Gmail (`markAsRead: message`) | Marks each processed message as read so it is not re-processed on the next trigger run. |
 | **7** | **Auto-Send Reply** *(Optional)* | Gmail (`send: message`) | Optional extension node to automatically send the generated reply (or trigger after Airtable approval). |
 
-For detailed data contracts, extension ports (`Memory`, `Tool`, `Output Parser`), and reliability patterns, see [`docs/architecture.md`](docs/architecture.md).
+### Airtable Data Storage
+
+Processed emails and AI-generated drafts are logged in the **Gmail AI Agent** Airtable base (`Table 1`), making it easy to review drafts, identify automated no-reply messages, and trace conversation threads:
+
+![Airtable Data Storage — Gmail AI Agent](assets/airtable-storage.jpg)
+
+| Column | Purpose |
+| :--- | :--- |
+| **Sender Name** | Display name of the email sender |
+| **From Email** | Sender's email address |
+| **Email Body** | Original incoming email content retrieved from Gmail |
+| **Body Draft Reply** | Context-aware response drafted by Google Gemini (or an automated/no-reply notice when no response is appropriate) |
+| **Thread ID** | Gmail thread ID for conversation traceability |
+
+For detailed data contracts, extension ports (`Memory`, `Tool`, `Output Parser`), schema mappings, and reliability patterns, see [`docs/architecture.md`](docs/architecture.md) and [`docs/airtable-schema.md`](docs/airtable-schema.md).
 
 ---
 
@@ -137,6 +151,7 @@ gmail-ai-agent/
 ├── .gitignore                       # Ignores credentials, local env files, and n8n state
 ├── .env.example                     # Reference configuration variables & credential checklist
 ├── assets/
+│   ├── airtable-storage.jpg         # Live Airtable base showing stored emails, drafts, and Thread IDs
 │   ├── how-it-works.png             # High-level 5-step workflow architecture diagram
 │   ├── workflow-architecture.png    # n8n canvas screenshot of the live workflow
 │   └── README.md                    # Guide for adding/embedding demo videos and visual assets
