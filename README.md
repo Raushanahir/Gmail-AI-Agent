@@ -38,15 +38,13 @@ Managing high-volume inboxes manually leads to repetitive drafting and inconsist
 
 ## Demo Video
 
-> **Add your walkthrough video here before publishing:**
->
-> - **Option A (Recommended on GitHub):** Open this `README.md` in the GitHub editor and drag-and-drop your `.mp4`/`.mov` recording directly below to auto-embed a native video player.
-> - **Option B (Hosted Link):** Replace the placeholder below with your YouTube/Loom link:
->   `[![Watch the Gmail AI Agent Demo](assets/workflow-architecture.png)](https://your-video-link-here)`
-> - **Option C (Local Asset):** Place a compressed `demo.mp4` inside [`assets/`](assets/README.md) and reference it here.
+Watch the live end-to-end **n8n Gmail AI Agent** workflow walkthrough:
 
-<!-- Replace this block with your embedded GitHub video URL or hosted video link -->
-_Video walkthrough coming soon — see [`assets/README.md`](assets/README.md) for embedding instructions._
+[![Watch Workflow Demo on Google Drive](https://img.shields.io/badge/Watch%20Workflow%20Demo-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
+
+[![Watch the Gmail AI Agent Workflow Demo](assets/workflow-architecture.png)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
+
+> **Direct Video Link:** [Gmail AI Agent — Full Workflow Walkthrough (Google Drive)](https://drive.google.com/file/d/1Q6h1CvOVZPxdHGx1AMFrkyfRPBGdyMPJ/view?usp=sharing)
 
 ---
 
