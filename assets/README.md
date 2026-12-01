@@ -1,0 +1,33 @@
+# Project Assets & Demo Video Guide
+
+This folder stores visual architecture assets and optional demo recordings for the **Gmail AI Agent** repository.
+
+## Included Files
+
+- `workflow-architecture.png` — Screenshot of the live n8n workflow canvas showing the trigger, Gmail nodes, AI Agent + Google Gemini Chat Model, Airtable record creation, and mark-as-read step.
+
+## Adding Your Demo Video
+
+Depending on your video file size and where you want to host it, choose one of the following methods:
+
+### Option 1: GitHub Native Video Embed (Recommended)
+1. Push this repository to GitHub.
+2. Open `README.md` in GitHub's web editor (`Edit file`).
+3. Drag and drop your `.mp4` or `.mov` demo video directly into the **Demo Video** section.
+4. GitHub automatically uploads the video to `github.com/user-attachments/assets/...` and embeds an interactive player without bloating your Git history.
+
+### Option 2: External Hosting (YouTube / Loom / Google Drive)
+Upload your walkthrough video externally and update the **Demo Video** section in `README.md` with a clickable preview badge or link:
+
+```markdown
+[![Watch Demo Video](assets/workflow-architecture.png)](https://your-video-url)
+```
+
+### Option 3: Commit Directly to `assets/`
+If your video is compressed (under ~25 MB, e.g., `assets/demo.mp4` or `assets/demo.gif`), copy it into this directory and reference it in `README.md`. For files larger than 50 MB, configure [Git LFS](https://git-lfs.com/) before committing:
+
+```bash
+git lfs install
+git lfs track "assets/*.mp4"
+git add .gitattributes assets/demo.mp4
+```

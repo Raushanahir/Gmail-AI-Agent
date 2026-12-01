@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OAuth & API credentials (never commit!)
+credentials/
+*credentials*.json
+*client_secret*.json
+*token*.json
+*.pem
+*.key
+
+# Local n8n state & exports containing secrets
+.n8n/
+n8n_data/
+*.sqlite
+*.db
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+node_modules/
